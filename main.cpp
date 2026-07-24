@@ -5,8 +5,6 @@ int main(){
     Book book2("title2", 30, "me");
     int result = 1;
     book1->printInfo();
-    book1->printInfo(4);
-    book1->pr
     int* ptr = (int*)malloc(sizeof(int));
     free(ptr);
 }
