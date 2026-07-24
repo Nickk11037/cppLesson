@@ -2,10 +2,16 @@
 #include <iostream>
 using namespace std;
 
-Book::printInfo(){
-    cout << print << pages << endl;
+void Book::printInfo() {
+    cout << "printinfo1" << endl;
 }
 
-Book::Book(string title, int pages, string author) : title(title), author(author), pages(pages) {
 
+
+Book::Book(string title1, int pages1, string author1) : title(title1), author(author1), pages(pages1) {
+
+}
+
+Book::~Book(){
+    cout << "Destructor called" << endl;
 }

@@ -10,7 +10,11 @@ protected:
     string author;
 
 public:
+virtual void read();
 Book(string title, int pages, string author);
+~Book();
 void printInfo();
-}
+void sayName();
+};
 
+#endif
